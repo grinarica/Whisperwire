@@ -12,7 +12,7 @@ function App() {
   }, [])
 
   return (
-    <div className="flex flex-col bg-slate-400 h-svh w-svw">
+    <div className="flex flex-col bg-neutral-100 h-svh w-svw">
       <BrowserRouter>
         <Navbar />
 

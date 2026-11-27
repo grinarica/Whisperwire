@@ -2,6 +2,7 @@ import { Hono } from 'hono'
 import mongoose from 'mongoose';
 import { auth } from './lib/auth';
 import { cors } from 'hono/cors'
+import userNumberRoutes from './routes/userNumberRoutes';
 
 try {
   await mongoose.connect(process.env.MONGO_URI!);
@@ -13,7 +14,9 @@ try {
 
 const app = new Hono()
 
-app.use('/api/*', cors({
+app.route("/api/user-number/", userNumberRoutes)
+
+app.use('/*', cors({
   origin: "http://localhost:5173",
   credentials: true
 }))

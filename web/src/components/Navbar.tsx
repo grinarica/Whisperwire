@@ -11,11 +11,11 @@ function Navbar() {
 
     if (isPending) return
   return (
-    <nav className="flex w-full justify-between items-center p-5 bg-neutral-300">
+    <nav className="flex w-full justify-between items-center p-5 bg-neutral-200">
         <div>
-            <Link to="/" className="font-bold">Encrypted Chat</Link>
+            <Link to="/" className="text-xl">Encrypted Chat</Link>
         </div>
-
+        
         <div className="flex flex-row gap-3">
             {!session &&
                 <>
