@@ -5,6 +5,7 @@ import SignUp from "./pages/SignUp"
 import Navbar from "./components/Navbar"
 import SignIn from "./pages/SignIn"
 import Dashboard from "./pages/Dashboard"
+import AddNewFriend from "./pages/AddNewFriend"
 
 function App() {
   useEffect(() => {
@@ -23,6 +24,7 @@ function App() {
           <Route path="/signin" element={<SignIn />} />
 
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/addnewfriend" element={<AddNewFriend />} />
         </Routes>
       </BrowserRouter>
     </div>

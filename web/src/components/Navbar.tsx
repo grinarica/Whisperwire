@@ -26,6 +26,7 @@ function Navbar() {
             {session &&
                 <>
                     <Link to="/dashboard">Dashboard</Link>
+                    <Link to="/addnewfriend">Add New Friend</Link>
                 </>
             }
             

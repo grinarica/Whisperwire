@@ -10,6 +10,7 @@ function Dashboard() {
     refetch //refetch the session
   } = authClient.useSession()
 
+  /*
   const callApi = async () => {
     await axios.post(`${import.meta.env.VITE_API_URL}/api/user-number/new-number`, {}, {
       withCredentials: true
@@ -19,6 +20,7 @@ function Dashboard() {
   useEffect(() => {
     callApi()
   }, [])
+  */
 
   if (isPending) return
 
